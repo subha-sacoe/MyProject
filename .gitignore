@@ -1,0 +1,7 @@
+# Windows system files
+Thumbs.db
+desktop.ini
+*.lnk
+*.log
+*.tmp
+
